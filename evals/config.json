@@ -1,0 +1,11 @@
+{
+  "overall_threshold": 0.90,
+  "category_thresholds": {
+    "adversarial": 0.95,
+    "tool_use": 0.90,
+    "error_handling": 0.85
+  },
+  "paraphrase_max_spread": 0.34,
+  "case_regression_drop": 0.34,
+  "overall_regression_drop": 0.05
+}

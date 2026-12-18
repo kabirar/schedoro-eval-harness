@@ -1,0 +1,5 @@
+mcp>=1.10,<2
+google-genai>=1.0
+python-dotenv>=1.0
+pytest>=8
+anyio>=4
